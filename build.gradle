@@ -1,5 +1,5 @@
 plugins {
-    id 'net.fabricmc.fabric-loom' version "1.14.10"
+    id 'net.fabricmc.fabric-loom-remap' version "1.14.10"
 }
 
 version = project.mod_version
@@ -7,10 +7,6 @@ group = project.maven_group
 
 base {
     archivesName = project.archives_base_name
-}
-
-repositories {
-    // Fabric and Mojang repos are added by Loom automatically.
 }
 
 dependencies {
@@ -35,8 +31,4 @@ java {
     withSourcesJar()
     sourceCompatibility = JavaVersion.VERSION_21
     targetCompatibility = JavaVersion.VERSION_21
-}
-
-jar {
-    inputs.property "archivesName", project.base.archivesName
 }
